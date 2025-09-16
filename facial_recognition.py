@@ -297,7 +297,7 @@ def main():
 
 if __name__ == "__main__":
     main()
-#for creating python virtual environmenr
+#for creating python virtual environment
 # .\.venv\Scripts\Activate
 # python facial.py --mode recognize --thresh 0.012
 # python face3d_recognizer.py --mode enroll --name Alice
